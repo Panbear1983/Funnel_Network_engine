@@ -2,6 +2,17 @@
 
 `funnel_network_engine` is an industry-agnostic research and visualization engine. It takes a user-defined industry, product, service, or technology area, guides the user through an intake survey, researches the relevant production/process stack, identifies companies involved at each layer, maps relationships between those companies, and exports the result as a funnel/network chart.
 
+<!-- ghrp:screenshots-start -->
+## Screenshots
+
+> Drawn automatically by the push tool from folder names only — never file contents or data. Repos with their own demo-data scenes show those instead.
+
+![Project map: the folders in this repository (names only, never file contents or data).](docs/screenshots/project-map.svg)
+
+*Project map: the folders in this repository (names only, never file contents or data).*
+
+<!-- ghrp:screenshots-end -->
+
 ## Core Goal
 
 Given a completed user intake form, the engine should produce a structured graph and image export showing:
